@@ -1145,7 +1145,7 @@ footer .lien-overlay{color:var(--dore)}
     </section>
   </main>
 
-  <footer>Outil de fan non officiel, sans lien avec Kinetic Games. Données de la version <span id="version-jeu">0.19.1</span> du jeu, <span id="date-donnees">octobre 2026</span>. <a class="lien-overlay" href="https://github.com/EthrNiity/Phasmophobia/releases/latest" target="_blank" rel="noopener">Overlay pour jouer en même temps (Windows)</a></footer>
+  <footer>Outil de fan non officiel, sans lien avec Kinetic Games. Données de la version <span id="version-jeu">0.20.0</span> du jeu, <span id="date-donnees">novembre 2026</span>. <a class="lien-overlay" href="https://github.com/EthrNiity/Phasmophobia/releases/latest" target="_blank" rel="noopener">Overlay pour jouer en même temps (Windows)</a></footer>
 </div>
 
 <div class="barre" id="barre"><span id="barre-txt"></span><button class="btn" data-act="voir">Voir</button></div>
@@ -1389,7 +1389,7 @@ const FICHES = {
   plus:["Peut se téléporter près d’un joueur pris au hasard.","En chasse, il suit les joueurs comme les autres : il ne traverse pas les murs."], x:"Un tas de sel piétiné."},
  fantome:{f:"Le regarder pendant une apparition ou une chasse fait fondre la santé mentale : 0,5 % par seconde à moins de 10 m.", w:"Une photo le fait disparaître pendant une apparition.",
   plus:["En chasse, il reste invisible 0,7 à 1,9 s entre deux flashs, contre 0,1 à 0,9 s pour les autres.","Peut marcher jusqu’à un joueur pris au hasard, loin de sa pièce."], x:"Une apparition qui reste visible après la photo."},
- poltergeist:{f:"Lance plusieurs objets à la fois, et fort.", w:"Sans objet à lancer autour de lui, il ne peut rien.", plus:[]},
+ poltergeist:{f:"Lance plusieurs objets à la fois, et fort.", w:"Sans objet à lancer autour de lui, il ne peut rien.", plus:["Depuis la v0.20, il peut aussi simplement interagir avec un objet au lieu de le lancer, mais il lance toujours plus souvent que les autres entités."]},
  banshee:{f:"Ne chasse qu’un seul joueur à la fois : sa cible.", w:"Craint le crucifix : il la bloque à 5 m, au lieu de 3.",
   plus:["Elle chasse selon la santé mentale de sa cible, pas selon la moyenne de l’équipe.","Tout le monde entend son cri au micro parabolique, pas seulement la cible.","En solo, la cible, c’est toi. En groupe, elle en change quand un joueur meurt."], x:"En groupe : elle poursuit un autre joueur alors que sa cible est à l’intérieur."},
  djinn:{f:"Fonce à 2,5 m/s vers un joueur qu’il voit à plus de 3 m, disjoncteur allumé.", w:"Disjoncteur coupé, il perd son pouvoir.",
@@ -1403,7 +1403,7 @@ const FICHES = {
  demon:{f:"Chasse plus souvent : dès 70 %, et parfois à n’importe quel niveau.", w:"Craint le crucifix : portée augmentée de moitié (4,5 m, 6 m ou 7,5 m selon le niveau du crucifix).",
   plus:["Peut rechasser 20 s après une chasse, au lieu de 25.","L’encens ne le retient que 60 s, au lieu de 90.","Un délai normal entre deux chasses ne l’écarte pas."]},
  yurei:{f:"Son pouvoir retire environ 15 % de santé mentale aux joueurs à moins de 7,5 m.", w:"Encensé dans sa pièce, il y reste enfermé 90 s.",
-  plus:["Ce pouvoir claque une porte de sa pièce, sans apparition ni sifflement.","N’importe quelle entité peut fermer une porte pendant une chasse ou une apparition : ça ne prouve rien à ce moment-là."]},
+  plus:["Ce pouvoir claque une porte de sa pièce, sans apparition ni sifflement.","Ses interactions normales avec les portes sont légèrement plus rapides que celles des autres entités.","Depuis la v0.20, il ouvre et ferme les portes pendant ses chasses, et les bouge plus vite que les autres entités.","N’importe quelle entité peut fermer une porte pendant une chasse ou une apparition : ça ne prouve rien à ce moment-là."]},
  oni:{f:"Plus actif quand des joueurs sont proches, et lance les objets fort et loin.", w:"Très actif, donc vite repéré. En chasse, il reste bien visible.",
   plus:["Ses apparitions coûtent 20 % de santé mentale, le double des autres.","Se montre plus souvent sous sa forme complète.","Un sifflement seul ne suffit pas à l’écarter : il faut avoir vu la boule de brume."], x:"Une apparition en boule de brume."},
  yokai:{f:"Parler près de lui l’énerve : il peut alors chasser dès 80 %.", w:"En chasse, il n’entend les voix et les appareils que de tout près (2,5 m).",
@@ -1411,7 +1411,7 @@ const FICHES = {
  hantu:{f:"Plus il fait froid, plus il est rapide : jusqu’à 2,7 m/s sous 0 °C.", w:"Lent au chaud : 1,4 m/s au-dessus de 15 °C.",
   plus:["N’accélère pas quand il te voit.","Coupe le disjoncteur deux fois plus souvent que les autres.","Il ne refroidit pas une pièce plus vite ni plus fort que les autres."], x:"L’entité allume le disjoncteur. En Cauchemar et Démence : pas de températures glaciales."},
  goryo:{f:"Son D.O.T.S. ne se voit qu’à la caméra vidéo, et seulement quand personne n’est dans la pièce.", w:"S’éloigne peu de sa pièce et n’en change jamais.",
-  plus:["Apparitions et chasses normales : seul son D.O.T.S. est particulier.","L’os dans sa pièce ne prouve rien : c’est le hasard."], x:"Un D.O.T.S. vu à l’œil nu, ou un changement de pièce favorite."},
+  plus:["Apparitions et chasses normales : seul son D.O.T.S. est particulier.","L’os dans sa pièce ne prouve rien : c’est le hasard.","Depuis la v0.20, le vœu « I Wish For Sanity » de la patte de singe ne le fait plus changer de pièce."], x:"Un D.O.T.S. vu à l’œil nu, ou un changement de pièce favorite."},
  myling:{f:"Silencieux en chasse : ses pas ne s’entendent qu’à 12 m, contre 20 m pour les autres.", w:"Produit plus souvent des sons paranormaux au micro parabolique.",
   plus:["Il peut quand même crier ou grogner en chasse, comme les autres."], x:"Des pas entendus de loin, bien avant que la lampe grésille."},
  onryo:{f:"Chaque 3e flamme soufflée lance une tentative de chasse, quelle que soit la santé mentale.", w:"Une flamme allumée à moins de 4 m le bloque comme un crucifix : il la souffle au lieu de chasser.",
