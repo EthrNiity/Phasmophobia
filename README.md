@@ -62,6 +62,7 @@ Une tâche planifiée surveille chaque matin les versions de Phasmophobia. Quand
 - Les valeurs viennent uniquement des notes de version officielles.
 - Une valeur absente des notes est écrite « À compléter à la main » (textes) ou `null` (seuil `tMin`/`tMax`, vitesse `sp`) : elle s'affiche « à compléter » et ne pèse pas dans le calcul.
 - Le nombre d'entités n'est jamais écrit en dur : l'appli utilise `GHOSTS.length`.
+- `etat-veille.json` garde la dernière version, le dernier build Steam et la date de la dernière annonce déjà traités par la veille. Elle le met à jour à chaque nouveauté, même sans changement de données.
 
 ## Données
 
